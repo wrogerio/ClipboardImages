@@ -5,7 +5,7 @@ import hashlib
 from io import BytesIO
 from PIL import Image, ImageGrab
 
-ARQUIVO_RESULTADO = "resultado.png"
+ARQUIVO_RESULTADO = input("Digite o nome do arquivo de resultado: ") + ".png"
 ultimo_hash = None
 
 
@@ -67,4 +67,5 @@ def monitorar_clipboard():
 
 
 if __name__ == "__main__":
+    limpar_clipboard()
     monitorar_clipboard()
